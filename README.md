@@ -4,11 +4,15 @@ Rust and AI developer with six-plus years of commercial experience, most of it o
 
 ### Currently building
 
-In my free time I work on two products with my co-founders.
+In my free time I build a few projects, solo and with co-founders.
 
 **[LookSee](https://github.com/okoflow/looksee)** is video analytics you host yourself. You connect your cameras, drag a few blocks together in a visual editor, and it starts spotting what you care about and pinging you.
 
 <a href="https://github.com/okoflow/looksee"><img src="https://raw.githubusercontent.com/okoflow/looksee/main/.github/screenshots/workflow-editor.jpg" alt="LookSee workflow editor" width="600"></a>
+
+**[Qubit Lab](https://qubit.okoflow.com/)** ([source](https://github.com/okoflow/qubit-lab)) is an open-source interactive book on how quantum computers work. Every figure runs on a real simulator you can drag, turn, and break as you scroll, and formulas only show up after the idea clicks.
+
+<a href="https://qubit.okoflow.com/"><img src="https://raw.githubusercontent.com/okoflow/qubit-lab/main/public/og/en/cover.jpg" alt="Qubit Lab — How a Quantum Computer Thinks" width="600"></a>
 
 **[Sitefield](https://sitefield.net/)** is a network of web services with AI assistants, built mostly by coding agents. It's live now. The first service is [NightAtlas](https://nightatlas.net/), a dream journal where you write down your dreams and explore their themes with AI.
 
